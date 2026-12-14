@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "two-zone-memory"
+version = "0.1.0"
+description = "Rung 10 of the QCCD-native chain: state is ions in memory zones, coherence time is a deadline."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["two_zone_memory*"]
